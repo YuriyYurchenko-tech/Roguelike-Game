@@ -55,7 +55,7 @@ HTML + CSS
 bash
 Копировать
 Редактировать
-git clone https://github.com/
+git clone https://github.com/YuriyYurchenko-tech/Roguelike-Game.git
 cd roguelike-test
 Открыть index.html в браузере (сервер не требуется).
 
